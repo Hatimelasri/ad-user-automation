@@ -1,0 +1,4 @@
+FirstName,LastName,Username,Group,Action
+Anna,Beispiel,abeispiel,GRP_Vertrieb,Create
+Max,Muster,mmuster,GRP_IT,Create
+Lisa,Test,Itest,GRP_Buchhaltung,Create
