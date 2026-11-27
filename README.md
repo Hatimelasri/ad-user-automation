@@ -34,16 +34,17 @@ Aufbau der CSV: `FirstName,LastName,Username,Group,Action` (Action: `Create` ode
 | Sperr-Test (`Disable`) | Konto deaktiviert, `Enabled: False` |
 
 ## Screenshots
-**Tests und Log**
+
+### Tests und Log
 ![Tests und Log](screenshots/01-tests-und-log.png)
 
-**OU mit Benutzern und Gruppen**
+### OU mit Benutzern und Gruppen
 ![OU und Gruppen](screenshots/02-ou-und-gruppen.png)
 
-**Gruppenmitgliedschaft (Max Muster in GRP_IT)**
+### Gruppenmitgliedschaft (Max Muster in GRP_IT)
 ![Mitglied von](screenshots/03-mitglied-von.png)
 
-**Domäne**
+### Domäne
 ![Domäne](screenshots/04-ad-domain.png)
 
 ## Probleme und Lösungen
